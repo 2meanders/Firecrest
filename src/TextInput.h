@@ -298,9 +298,6 @@ public:
             if (characterIndex > _cursorPosition) {
                 return lineNum;
             }
-            if (characterIndex == _cursorPosition) {
-                return lineNum;
-            }
         }
         return lines.size() - 1;
     }
